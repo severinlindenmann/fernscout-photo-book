@@ -1,0 +1,15 @@
+{
+  "name": "fernscout",
+  "owner": {
+    "name": "Severin Lindenmann",
+    "url": "https://books.fernscout.ch"
+  },
+  "plugins": [
+    {
+      "name": "fernscout-photo-book",
+      "source": "./",
+      "description": "Printed photo books from your chat, delivered in Switzerland."
+    }
+  ],
+  "description": "Fernscout: printed photo books from your chat."
+}
