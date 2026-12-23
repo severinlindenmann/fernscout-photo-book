@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ch.fernscout.books/photo-books",
-  "title": "Fernscout",
+  "title": "Photo Book – Fernscout",
   "description": "Make a printed photo book in the chat: photos, ideas, preview, order. Delivered in Switzerland.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://books.fernscout.ch",
   "remotes": [{ "type": "streamable-http", "url": "https://books.fernscout.ch/mcp" }]
 }

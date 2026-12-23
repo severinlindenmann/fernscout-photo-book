@@ -1,7 +1,7 @@
 {
   "name": "fernscout-photo-book",
-  "version": "1.0.0",
-  "description": "Make a printed photo book in the chat: add photos, pick an idea, leaf through every page, order. Delivered in Switzerland.",
+  "version": "1.0.1",
+  "description": "Make a printed photo book in the conversation: add photos, choose an idea, look through every page and order the finished book.",
   "author": {
     "name": "Severin Lindenmann",
     "url": "https://books.fernscout.ch"

@@ -45,7 +45,7 @@ Millimetres from the top left corner of the page. Later elements lie on top. Eve
 [{"type": "map", "x": 20, "y": 60, "w": 170, "h": 150, "land": "#e6dcc3", "border": "#ffffff", "sea": "#c9dbe0", "countries": {"PT": "#f0c987"},
   "stops": [{"lat": 38.72, "lon": -9.14, "name": "Lisbon"}, {"lat": 41.15, "lon": -8.61, "name": "Porto"}], "route": "curve", "color": "#b3432b", "dash": [2, 1.5], "font": "typewriter", "size": 9}]
 ```
-The map finds its own section around the stops, or takes `bounds` [west, south, east, north]. Coasts and borders are right down to about 100 km; for one town draw your own plan and say it is a sketch. Use only places the person named or a photo shows.
+The map finds its own section around the stops, or takes `bounds` [west, south, east, north]; `countries` only colours them, so a map needs stops or bounds. Coasts and borders are right down to about 100 km; for one town draw your own plan and say it is a sketch. Use only places the person named or a photo shows.
 
 ## Fields and lines
 ```json

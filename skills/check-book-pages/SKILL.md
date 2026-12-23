@@ -23,4 +23,6 @@ Call `check_pages` with `from` 0, 8, 16 and so on until the back cover, then ope
 
 Correct with `change_pages` and look at the changed pages again. Two rounds are normal. If you can start a second assistant, let it look without telling it your reasons.
 
+The printer needs one white leaf that `check_pages` does not show: it lies right before the last page, so the book still ends on its own last page. Tell the person when they ask about white pages.
+
 Then call `show_book` and tell the person in two sentences what the idea is and what you are unsure about. Only a book without `high` problems can be printed.
