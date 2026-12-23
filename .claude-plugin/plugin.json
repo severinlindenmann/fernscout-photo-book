@@ -16,5 +16,9 @@
     "print",
     "gift"
   ],
-  "privacyPolicyUrl": "https://books.fernscout.ch/en/legal.html"
+  "privacyPolicyUrl": "https://books.fernscout.ch/en/legal.html",
+  "repository": "https://github.com/severinlindenmann/fernscout-photo-book",
+  "documentationUrl": "https://github.com/severinlindenmann/fernscout-photo-book#readme",
+  "supportUrl": "https://books.fernscout.ch/en/legal.html",
+  "termsOfServiceUrl": "https://books.fernscout.ch/en/terms.html"
 }
