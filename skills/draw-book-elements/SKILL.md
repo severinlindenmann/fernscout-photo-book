@@ -1,11 +1,11 @@
 ---
 name: draw-book-elements
-description: Everything that can be placed on a page of a Fernscout photo book, with snippets that work - photos in any outline and colour, 24 fonts, drawings in SVG, maps, styles and motifs. Read before designing pages or covers freely.
+description: Everything that can be placed on a page of a printed photo book, with snippets that work - photos in any outline and colour, 24 fonts, drawings in SVG, maps, styles and motifs. Read before designing pages or covers freely.
 ---
 
 # What you can place
 
-Millimetres from the top left corner of the page. Later elements lie on top. Every page has a `background` colour and up to 120 `elements`. Colours are `#rrggbb`.
+Millimetres from the top left corner of the page. Later elements lie on top. Every page has a `background` colour and up to 120 `elements`. Shapes that repeat (a strip of days, tiles, a grid) belong together in one `art` element. Colours are `#rrggbb`.
 
 ## Photos
 ```json
@@ -22,13 +22,14 @@ Millimetres from the top left corner of the page. Later elements lie on top. Eve
 ```json
 [{"type": "text", "text": "17", "x": 60, "y": -20, "w": 200, "size": 300, "font": "fat", "color": "#e8c9a0", "decor": true},
  {"type": "text", "text": "kilometre 412", "x": 20, "y": 30, "w": 120, "size": 9, "font": "mono", "caps": true, "tracking": 0.2},
- {"type": "text", "text": "Grilled fish, twice", "x": 20, "y": 200, "w": 90, "size": 13, "font": "oldprint", "leader_to": 170},
+ {"type": "text", "text": "Grilled fish, twice", "x": 20, "y": 200, "w": 110, "size": 13, "font": "oldprint", "leader_to": 160},
+ {"type": "text", "text": "CHF 24", "x": 150, "y": 200, "w": 40, "size": 13, "font": "oldprint", "align": "right"},
  {"type": "text", "text": "We never found the museum.", "x": 20, "y": 230, "w": 150, "h": 36, "size": 40, "font": "note", "valign": "bottom"}]
 ```
 - Fonts for reading: `serif`, `sans`, `elegant`, `oldprint`, `typewriter`, `mono`, `narrow`. By hand: `hand`, `note`, `marker`, `tall`, `script`. For titles: `display`, `fat`, `poster`, `slab`, `deco`, `western`, `gothic`, `groovy`, `comic`, `wide`, `stencil`, `neon`, `pixel`.
 - With `h` the text gets the largest size that fits its box, up to `size`. Use it whenever you are not sure.
 - `decor` is for letters used as a picture. They may run off the page and lie under other words.
-- `leader_to` draws dots from the last word to that x: menus, prices, lists. `outline` draws only the edge of the letters.
+- `leader_to` draws dots from the last word to that x: menus, prices, lists. A price or number after the dots is a second text with `align` right, its box ending at the column edge, so no width has to be guessed. `outline` draws only the edge of the letters.
 
 ## Your own drawings
 ```json

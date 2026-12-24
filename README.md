@@ -4,8 +4,6 @@ Make a printed photo book in the chat. Add your photos, pick one of three ideas 
 
 We deliver to Switzerland, the EU, the United Kingdom, the USA and Australia.
 
-![A finished book in the chat](https://books.fernscout.ch/img/store/4-book.png)
-
 Server address (MCP, no sign-in): `https://books.fernscout.ch/mcp`
 
 ## Connect
