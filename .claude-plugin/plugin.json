@@ -1,7 +1,7 @@
 {
   "name": "fernscout-photo-book",
   "displayName": "Photo Book – Fernscout",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Make a printed photo book in the conversation: add photos, choose an idea, look through every page and order the finished book.",
   "author": {
     "name": "Severin Lindenmann",

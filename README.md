@@ -10,12 +10,7 @@ Server address (MCP, no sign-in): `https://books.fernscout.ch/mcp`
 
 **Claude (web, desktop, phone):** open [Fernscout in Claude's directory](https://claude.ai/directory/fernscout) and add it.
 
-**Claude Code:**
-
-    claude plugin marketplace add severinlindenmann/fernscout-photo-book
-    claude plugin install fernscout-photo-book@fernscout
-
-**ChatGPT and others:** step-by-step guides at https://books.fernscout.ch
+**Claude Code, ChatGPT and others:** step-by-step guides at [books.fernscout.ch](https://books.fernscout.ch)
 
 ## Try it
 
