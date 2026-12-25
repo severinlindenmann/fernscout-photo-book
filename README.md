@@ -1,5 +1,7 @@
 # Photo Book – Fernscout, for Claude, ChatGPT and other assistants
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-severinlindenmann-fernscout-photo-book-7be32da6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-severinlindenmann-fernscout-photo-book-7be32da6)
+
 Make a printed photo book in the chat. Add your photos, pick one of three ideas made with your own pictures, leaf through every page, then order. Deutsch, English, Français, Italiano.
 
 We deliver to Switzerland, the EU, the United Kingdom, the USA and Australia.
